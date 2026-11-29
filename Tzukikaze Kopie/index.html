@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Tsukikaze</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&family=Noto+Serif+JP:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/styles.css">
+
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/","rapier":"https://cdn.jsdelivr.net/npm/@dimforge/rapier3d-compat@0.14.0/rapier.es.js"}}
+</script>
+</head>
+<body class="menu">
+<canvas id="c"></canvas>
+<div id="fade"></div>
+<div id="lids"><i class="t"></i><i class="b"></i></div>
+<div class="lb" id="lbTop"></div><div class="lb" id="lbBot"></div>
+<div id="sub"><div id="subName"></div><div id="subText"></div></div>
+<div id="skipHint">[LEERTASTE] halten zum Überspringen <span class="bar"><i id="skipFill"></i></span></div>
+<div id="choices"></div>
+<div id="qte" class="hidden"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="rgba(0,0,0,.45)" stroke="rgba(255,255,255,.15)" stroke-width="5"/><circle id="qteRing" cx="60" cy="60" r="52" fill="none" stroke="#d8b46a" stroke-width="5" stroke-dasharray="326.7" stroke-dashoffset="0" transform="rotate(-90 60 60)" stroke-linecap="round"/></svg><div class="key" id="qteKey">E</div><div class="lbl" id="qteLbl">Drücken</div></div>
+<div id="titleCard"><div class="pre" id="tcPre">SKY GAMES PRESENT</div><div class="jp">月風</div><div class="en">TSUKIKAZE</div><div class="by" id="tcBy">EIN SPIEL VON VALLE</div><div class="seal">風</div></div>
+<div id="splash"><div class="logo">SKY <span>GAMES</span></div><div class="p">PRESENT</div><div class="title">月風 · TSUKIKAZE</div><div class="by">EIN SPIEL VON VALLE</div></div>
+<div id="hud">
+  <div id="tags"></div><div id="dmgNums"></div><div id="lockMark"></div><div id="crosshair"></div>
+  <div id="mission"><div class="k" id="mKind">Hauptmission</div><div class="t" id="mTitle">—</div><div class="o" id="mObj">—</div></div>
+  <div id="compass"></div>
+  <div id="money">⛁ <b id="moneyV">0</b> Mon</div><div id="clock"></div>
+  <div id="region"><div class="a" id="regA"></div><div class="b" id="regB"></div></div>
+  <div id="banner"><div class="a" id="banA"></div><div class="b" id="banB"></div><div class="line"></div></div>
+  <div id="hint"></div><div id="notifs"></div><div id="prompt"></div>
+  <div id="bossBar"><div class="n" id="bossName"></div><div class="barWrap"><div class="barFill" id="bossFill"></div></div><div class="barWrap" style="height:4px"><div class="barFill" id="bossPoise"></div></div></div>
+  <div id="breath"><i id="breathFill"></i></div>
+  <div id="honorMeter" title="Ehre / Schatten"><i id="honorMark"></i></div>
+  <div id="chatLog"></div><div id="netList"></div>
+  <div id="bars">
+    <div id="resolve"><i></i><i></i><i></i><span class="lvl" id="lvlTxt"></span></div>
+    <div class="barWrap"><div class="barFill" id="hpLag"></div><div class="barFill" id="hpFill"></div></div>
+    <div class="barWrap" style="height:5px"><div class="barFill" id="stFill"></div></div>
+    <div class="barWrap" id="breathBar" style="height:4px;opacity:0;transition:opacity .4s;margin-top:3px"><div class="barFill" style="background:#6ac8f0;width:100%"></div></div>
+    <div class="barWrap" style="height:4px"><div class="barFill" id="kiFill"></div></div>
+  </div>
+  <div id="weaponHud"></div>
+  <canvas id="mini" width="380" height="380"></canvas>
+</div>
+<div id="touch" class="hidden"></div>
+<div id="screens"></div>
+<div id="dlg" class="hidden"><div class="n" id="dlgName"></div><div class="tx" id="dlgText"></div><div class="opts" id="dlgOpts"></div></div>
+<div id="loading" class="screen"><div class="t mincho">月風</div><div class="s">TSUKIKAZE</div><div id="loadBar"><i></i></div><div id="loadTxt">Die Insel erwacht …</div><div id="loadTip"></div></div>
+<div id="scWrap"></div>
+<div id="fps"></div>
+<div id="err"></div>
+<script type="module" src="./js/loader.js"></script>
+</body></html>
